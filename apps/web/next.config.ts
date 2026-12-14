@@ -7,6 +7,10 @@ const nextConfig: NextConfig = {
   turbopack: {
     root: path.join(import.meta.dirname, '../..'),
   },
+  agentRules: false,
+  experimental: {
+    agentUpgrade: false,
+  },
 }
 
 export default nextConfig
