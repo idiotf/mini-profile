@@ -32,7 +32,7 @@
     "typescript-eslint": "^8.75.0"
   },
   "peerDependencies": {
-    "mediabunny": "^1.66.7",
+    "mediabunny": "1.65.2",
     "typescript": "^5.9.3"
   },
   "scripts": {

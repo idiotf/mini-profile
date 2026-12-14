@@ -31,6 +31,6 @@
   "dependencies": {
     "@mini-profile/avif-muxer-mediabunny": "workspace:*",
     "@mini-profile/bind-signal": "workspace:*",
-    "mediabunny": "^1.66.7"
+    "mediabunny": "1.65.2"
   }
 }
